@@ -174,7 +174,7 @@ WINSPLIT_LOCKED_MODS=numlock nix develop -c ./target/debug/winsplit kate konsole
 ## Agent plugins (opencode.jsonc)
 
 `opencode.jsonc` carries the standard audit-agent pins (ten general-skills
-audit agents pinned to their reviewed plugin rank, `proxy/warrant-officer`)
+audit agents pinned to their reviewed plugin rank, `proxy/08-l-warrant-officer`)
 plus the `agentmem` plugin and its prompt injection. Same contract as
 `../modelmux/opencode.json`: the `agent` block replaces plugin registration,
 so each pin carries the full agent (`prompt` via `{file:...}`, `mode`,
